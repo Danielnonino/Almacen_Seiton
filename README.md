@@ -1,1 +1,1 @@
-﻿# Almacén Seiton
+# Almacén Seiton
